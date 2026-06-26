@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Watch Now</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:#111;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.container{
+width:100%;
+max-width:380px;
+background:#1b1b1b;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 0 20px rgba(0,0,0,.6);
+}
+
+.player{
+position:relative;
+cursor:pointer;
+}
+
+.player img{
+width:100%;
+display:block;
+}
+
+.play{
+position:absolute;
+left:50%;
+top:50%;
+transform:translate(-50%,-50%);
+width:70px;
+height:70px;
+background:rgba(0,0,0,.55);
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+transition:.3s;
+}
+
+.play:hover{
+transform:translate(-50%,-50%) scale(1.08);
+background:rgba(255,0,0,.75);
+}
+
+.play:before{
+content:'';
+border-left:22px solid #fff;
+border-top:14px solid transparent;
+border-bottom:14px solid transparent;
+margin-left:5px;
+}
+
+.button{
+display:block;
+width:82%;
+margin:18px auto 10px;
+padding:16px;
+background:#ff0000;
+color:#fff;
+text-align:center;
+font-weight:bold;
+font-size:18px;
+text-decoration:none;
+border-radius:12px;
+transition:.3s;
+}
+
+.button:hover{
+background:#d80000;
+}
+
+.note{
+text-align:center;
+font-size:13px;
+color:#bfbfbf;
+padding-bottom:18px;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<div class="player" onclick="go()">
+<img src="https://cdn.aceimg.com/1Bdh9ElDL.jpg" alt="Thumbnail">
+
+<div class="play"></div>
+
+</div>
+
+<a class="button" href="https://mediaplaycc.site">
+▶ Watch Now
+</a>
+
+<div class="note">
+Tap the button above to continue.
+</div>
+
+</div>
+
+<script>
+function go(){
+window.location.href="https://mediaplaycc.site";
+}
+</script>
+
+</body>
+</html>
